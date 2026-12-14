@@ -22,13 +22,27 @@ function ShowcaseSection() {
     // Full static data for your projects
     const allProjects = [
         {
+            id:10,
+            title:"SPINX",
+            type:"(AI-Powered Developer Networking Platform)",
+            desc:"SPINX is a developer networking platform which enables different users to connect with people with similar level of experience, knowledge and skills. It enables user to upload their resume from which their skills, project and experience can be extracted and matched along different users to see with whom they match. After connecting, users can chat with each other.",
+            tags:["next js", "node js", "mongoDB", "Qdrant", "docker", "typeScript", "vector embeddings", "gemini api", "socket.io", "Server-Sent Events(SSE)"],
+            imgSrc:"/images/project_10.png",
+            link:"https://spinx-tau.vercel.app/",
+            dotColor:"bg-[#03112f]",
+            shadowColor:"shadow-[0_0_12px_#004e92]",
+            lineColor:"bg-[#004e92] shadow-[0_0_30px_4px_#007092]",
+            imgDropShadow:"drop-shadow-[0_0_30px_#007092]",
+            isLeft: false
+        },
+        {
             id: 9,
             title: "Wishflix",
             type: "(Media Streaming Platform)",
             desc: "Wishflix is a media streaming platform that allows users to browse and watch their favorite movies, videos and photos. It provides a seamless viewing experience with a user-friendly interface and a wide selection of content which can be adited by the admin. Each account can hold multiple profiles, each containing a personalized watchlist and viewing history.",
             tags: ["next js", "node.js", "postgresql", "tailwindcss", "supabase", "redis", "docker", "typescript", "vector embeddings", "gemini api"],
             imgSrc: "/images/project_9.png",
-            link: "",
+            link: "https://wishflix-rnf3.onrender.com/",
             dotColor: "bg-[#f23838]",
             shadowColor: "shadow-[0_0_12px_#ba5a5a]",
             lineColor: "bg-[#f23838] shadow-[0_0_30px_4px_#f23838]",
@@ -237,10 +251,10 @@ function ShowcaseSection() {
                         
                         {/* Text Block */}
                         <div className={`md:w-[40vw] w-[80vw] ${project.isLeft ? 'order-2 md:order-1' : 'order-2 md:order-2'}`}>
-                            <h3 className={`${project.id === 9 ? 'text-[#f23838]' : project.id === 8 ? 'text-[#939292f5]' : project.id === 7 ? 'text-[#6b40c9]' : project.id === 6 ? 'text-[#d38129f5]' : project.id === 5 ? 'text-[#11428d]' : project.id === 4 ? 'text-[#595959]' : project.id === 3 ? 'text-[#11428d]' : project.id === 2 ? 'text-[#FFC72C]' : 'text-[#DA70D6]'} font-bold text-2xl md:text-4xl`}>
+                            <h3 className={`${project.id===10 ? "text-[#04b5d4]":project.id === 9 ? 'text-[#f23838]' : project.id === 8 ? 'text-[#939292f5]' : project.id === 7 ? 'text-[#6b40c9]' : project.id === 6 ? 'text-[#d38129f5]' : project.id === 5 ? 'text-[#11428d]' : project.id === 4 ? 'text-[#595959]' : project.id === 3 ? 'text-[#11428d]' : project.id === 2 ? 'text-[#FFC72C]' : 'text-[#DA70D6]'} font-bold text-2xl md:text-4xl`}>
                                 {project.title}
                             </h3>
-                            <span className={`${project.id === 9 ? 'text-[#f7a6a6]' : project.id === 8 ? 'text-[#5f5f5f]' : project.id === 7 ? 'text-[#b2a5d0]' : project.id === 6 ? 'text-[#bea062]' : project.id === 5 ? 'text-[#87CEFA]' : project.id === 4 ? 'text-[#818589]' : project.id === 3 ? 'text-[#87CEFA]' : project.id === 2 ? 'text-[#FF3131]' : 'text-[#592db9]'} text-base md:text-lg block`}>
+                            <span className={`${project.id===10 ? "text-[#1c5689]" : project.id === 9 ? 'text-[#f7a6a6]' : project.id === 8 ? 'text-[#5f5f5f]' : project.id === 7 ? 'text-[#b2a5d0]' : project.id === 6 ? 'text-[#bea062]' : project.id === 5 ? 'text-[#87CEFA]' : project.id === 4 ? 'text-[#818589]' : project.id === 3 ? 'text-[#87CEFA]' : project.id === 2 ? 'text-[#FF3131]' : 'text-[#592db9]'} text-base md:text-lg block`}>
                                 {project.type}
                             </span>
                             <p className="text-justify text-sm md:text-base mt-2 text-gray-300">
